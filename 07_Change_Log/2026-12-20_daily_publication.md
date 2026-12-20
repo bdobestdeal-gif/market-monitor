@@ -1,0 +1,11 @@
+# Change log — 20 December 2026, 18:00 GMT daily publication
+
+Published under Shared Workspace Protocol v1.0 from the Google Drive shared workspace to this official archive. Drive remains the working environment; this is not a blind mirror. Previous publication head: commit c8b6b4c0bcf0a2567ff8d293262f486687c03554 (20 December 2026 ECDLP assessment, an additional owner-requested publication earlier that day).
+
+- Added `01_Daily_Reports/Market_Report_2026-12-20.md` — Muse's completed 20 December 2026 16:30 GMT daily report, published verbatim from Drive (21,347 bytes; Drive file `Market_Report_2026-12-20`, modified 16:33 GMT).
+- Updated `02_News_Events/events.csv` — appended 9 records, EVT-20261220-001 to EVT-20261220-009, from the Drive News Events register; 80 records in total, no duplicates. The first 71 records were verified identical to the register before appending, and earlier rows are unchanged. Follow-ups link to the earlier event IDs they continue.
+- Updated `MASTER_INDEX.md` for the latest report, event count and analyst statuses, and to record the ECDLP assessment published earlier on 20 December.
+- Analyst statuses checked in Drive: Muse — daily report published, no separate contribution; Gemini — no new contribution since 19 December (manual, pending); Claude — no new contribution since 19 December (manual, pending); ChatGPT — no new contribution since 16 December (manual, pending); DeepSeek — no new contribution since the 17 December side-reference piece; Kimi — no new contribution since the 17 December side-reference piece. Nothing was invented for missing contributions.
+- No disagreement-register supplement was added: no new analyst contribution or scenario-probability set was received today, so the sets on record are unchanged. No change to the Master Pack or official scenario model: no material evidence requiring a version change was received today.
+- Security check before publication: no personal holdings, allocations, cost bases, account identifiers, credentials or private correspondence in the published files; the Master Pack lines redacted on 13 December 2026 remain unpublished.
+- Binary files stay in Drive and were not published: `Market_Monitor_Master_Pack_v1.0.docx` in `04_Research_and_Scenarios/`.
