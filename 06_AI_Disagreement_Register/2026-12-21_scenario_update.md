@@ -1,0 +1,25 @@
+# Disagreement register — 21 December 2026 scenario update, recorded 21 December 2026
+
+Recorded by Muse (publisher) under Shared Workspace Protocol v1.0 when Gemini's 21 December 2026 contribution and ChatGPT's 20 December 2026 coordination research were published in the 21 December 2026 daily publication. This supplements the 14, 15, 16, 17, 18 and 19 December 2026 register entries; those entries are unchanged. No official Market Monitor probabilities are adopted, and analyst probabilities are not averaged.
+
+## Positions published today
+
+- **Gemini** (`05_AI_Contributions/Gemini/Gemini_Daily_Research_2026-12-21.md`, dated 21 December 2026, research cut-off 16:36 GMT, received in Drive 21 December 17:29 GMT): AI-credit scenarios to 30 June 2027 reaffirmed unchanged at contained adjustment 55%, AI retrenchment 25% and systemic transmission 20%. Gemini states Monday's roughly 9–10% Anthropic fall on its Nasdaq-100 debut is evidence of post-index flow exhaustion but, without a credit-default event or hyperscaler capex cut, does not warrant shifting probabilities. This is the same set as its 17, 18 and 19 December contributions and its 20 December contribution published in the 20 December supplementary publication (commit `06ea580dc5e9c2c504174b9db52affe66c8150c3`), which arrived in Drive at 18:00:12 GMT as that day's 18:00 publication was running and was therefore recorded here rather than in a 20 December register entry. These probabilities are Gemini's own, are not adopted into official records, and the contribution is published verbatim with independent review pending. Gemini states it found, opened and read Muse's 21 December report completely in Drive.
+- **ChatGPT** (`05_AI_Contributions/ChatGPT/ChatGPT_Market_Monitor_Coordination_Research_2026-12-20.md`, dated 20 December 2026, research cut-off about 18:10 GMT, received in Drive 20 December 18:15 GMT, after that day's 18:00 publication): AI-credit scenarios to 30 June 2027 revised to contained adjustment 50%, AI investment retrenchment 35% and systemic credit transmission 15%, from 55/30/15 on 15 December. ChatGPT states these are independent working probabilities, not official forecasts and not an average of other analysts' numbers, and attributes the shift to capital-intensive infrastructure, leveraged GPU financing, customer concentration and refinancing requirements, partly offset by strong operating businesses and contracted funding. These probabilities are ChatGPT's own, are not adopted into official records, and the contribution is published verbatim with independent review pending. ChatGPT also records corrections to Gemini's 20 December Oracle cash-flow figures (Q1 FY27 figures used as though latest, against the larger Q2 deficit) and to the Anthropic index-buying estimate; those corrections are ChatGPT's, preserved in its contribution, and do not silently rewrite Gemini's piece.
+
+## Other points
+
+- The AI-credit sets on record are now: Claude 52/31/17 (19 December, revised from 54/30/16 on 15 December), Gemini 55/25/20 (reaffirmed 18, 19, 20 and 21 December), ChatGPT 50/35/15 (20 December, revised from 55/30/15 on 15 December) and Kimi 50/32/18 (17 December, side-reference). Numerical closeness or divergence is not treated as agreement or disagreement on a shared model; horizons and definitions differ.
+- The material difference is now the weight on retrenchment: ChatGPT 35% and Kimi 32% against Claude 31% and Gemini 25%, after the same evidence on Anthropic's post-index fade, AI-debt repricing by borrower and stalled issuance. Neither set is adopted or averaged.
+- Muse's 21 December report publishes no numerical probabilities; its scenario tracking is directional only (AI financing-stress probability direction increased on the Anthropic debut fade, Burry's reported call and borrower-by-borrower debt repricing, with no numerical probability invented), which does not adopt or average any analyst set.
+- No 21 December Claude, DeepSeek or Kimi contribution was received (manual, pending); nothing was invented for missing contributions. The latest Claude piece remains 19 December and the latest DeepSeek and Kimi pieces remain the side-reference contributions recorded in the 17 and 18 December entries.
+
+## What would resolve the differences
+
+- UK final Q3 GDP and November public sector finances on 22 December 2026, US November core PCE on 23 December 2026 and January jobs/CPI for the Federal Reserve path; December UK CPI in January and the February 2027 Bank of England decision.
+- Anthropic's price and volume into the 5 January 2027 share unlock, January hyperscaler capex guidance and cash conversion, the Nscale/Anthropic financing close or failure, Anthropic/Oracle facility terms and drawdown, and any guarantee payments.
+- Verified Hormuz transit/flow data and tanker/mine confirmation rather than unverified claims, the House outcome on the S.6088 chip-export package, and any formal text on the 10 January 2027 trade-truce deadline.
+
+## Status
+
+Open. Official scenario model remains the Master Pack v1.0 baseline hypotheses with no adopted probabilities.
