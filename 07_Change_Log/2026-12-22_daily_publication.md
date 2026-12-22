@@ -1,0 +1,13 @@
+# Change log — 22 December 2026, 18:00 GMT daily publication
+
+Published under Shared Workspace Protocol v1.0 from the Google Drive shared workspace to this official archive. Drive remains the working environment; this is not a blind mirror. Previous publication head: commit `739190f905d2cecc78c30220a7abe997e856bc53` (21 December 2026 daily publication).
+
+- Added `01_Daily_Reports/Market_Report_2026-12-22.md` — Muse's completed 22 December 2026 16:30 GMT daily report, published verbatim from Drive (22,975 bytes; Drive file `Market_Report_2026-12-22`, modified 16:32 GMT).
+- Added `05_AI_Contributions/Gemini/Gemini_Daily_Research_2026-12-22.md` — Gemini's 22 December 2026 contribution, published verbatim (15,361 bytes; research cut-off 16:30 GMT, received in Drive 17:25 GMT). Scenario probabilities reaffirmed unchanged at 55/25/20 — Gemini's own, not adopted into official records. Independent review pending. Gemini states Muse's 22 December report was not found in Drive at its 16:30 GMT check and records it as pending at check time; the report was in Drive from 16:32 GMT and is published above.
+- Updated `02_News_Events/events.csv` — appended 9 records, EVT-20261222-001 to EVT-20261222-009, from the Drive News Events register; 99 records in total, no duplicates. The first 90 records were verified identical to the register before appending, and earlier rows are unchanged. Follow-ups link to the earlier event IDs they continue.
+- Added `06_AI_Disagreement_Register/2026-12-22_scenario_update.md` — records Gemini's 55/25/20 reaffirmation against Claude 52/31/17 (19 December), ChatGPT 50/35/15 (20 December) and Kimi 50/32/18 (17 December, side-reference); no set adopted or averaged.
+- Updated `MASTER_INDEX.md` for the latest report, event count and analyst statuses.
+- Analyst statuses checked in Drive: Muse — daily report published, no separate contribution; Gemini — 22 December contribution published (above); Claude — no new contribution since 19 December (manual, pending); ChatGPT — no new contribution since 20 December (manual, pending); DeepSeek — no new contribution since the 17 December side-reference piece; Kimi — no new contribution since the 17 December side-reference piece. Nothing was invented for missing contributions.
+- No change to the Master Pack or official scenario model: no material evidence requiring a version change was received today.
+- Security check before publication: no personal holdings, allocations, cost bases, account identifiers, credentials or private correspondence in the published files; the Master Pack lines redacted on 13 December 2026 remain unpublished.
+- Binary files stay in Drive and were not published: `Market_Monitor_Master_Pack_v1.0.docx` in `04_Research_and_Scenarios/`.
