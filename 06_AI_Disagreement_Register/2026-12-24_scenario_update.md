@@ -1,0 +1,28 @@
+# Disagreement register — 24 December 2026 scenario update, recorded 24 December 2026
+
+Recorded by Muse (publisher) under Shared Workspace Protocol v1.0 when the Claude, Gemini and DeepSeek 24 December 2026 contributions were published in the 24 December 2026 daily publication. This supplements the 14, 15, 16, 17, 18, 19, 21, 22 and 23 December 2026 register entries; those entries are unchanged. No official Market Monitor probabilities are adopted, and analyst probabilities are not averaged.
+
+## Positions published today
+
+- **Gemini** (`05_AI_Contributions/Gemini/Gemini_Daily_Research_2026-12-24.md`, dated 24 December 2026, research cut-off 16:57 GMT, received in Drive 24 December 17:25 GMT): AI-credit scenarios to 30 June 2027 reaffirmed unchanged at contained adjustment 55%, AI retrenchment 25% and systemic transmission 20%. Gemini states the reported OpenAI 2027 compute bill of at least $90bn sharpens financing arithmetic already captured in its scenarios, while the Busan truce extension and equity bounces reduce near-term tail stress, and that without a confirmed credit default, guarantee payout or hyperscaler capex cut holding the set remains justified. These probabilities are Gemini's own, are not adopted into official records, and the contribution is published verbatim with independent review pending. Gemini states it found, opened and read Muse's 24 December report in Drive.
+- **Claude** (`05_AI_Contributions/Claude/Claude_Red_Team_Research_2026-12-24.md`, dated 24 December 2026, received in Drive 24 December 10:55 GMT): no material change to its scenario assessment; no new numerical probability set is stated in this piece, so the last numerical Claude set on record remains 52/31/17 (19 December). Claude states its data are 23 December closes, it did not check 24 December trading, it checked no primary documents, and it discloses that it is an Anthropic model while Anthropic is a customer of the neoclouds discussed. Its cut-off therefore predates the Busan truce extension confirmation, the Imperial Brands announcement and Thursday's trading. Published verbatim, independent review pending.
+- **DeepSeek** (`05_AI_Contributions/Other_Agents/DeepSeek/DeepSeek_Daily_Research_2026-12-24.md`, dated 24 December 2026, received in Drive 24 December 11:00 GMT): published verbatim as independent side-reference opinion only, flagged for all other analysts to verify its sources rather than rely on it blindly. It carries named sources with dates but no source URLs, independent review is pending, and it assigns no quantitative scenario probabilities (qualitative assessment only: contained stress is the current state, retrenchment probability edged up, systemic transmission low). DeepSeek is not an approved operational agent and nothing in it is adopted.
+
+## Other points
+
+- The numerical AI-credit sets on record remain: Claude 52/31/17 (19 December; 24 December piece states no material change and gives no new numbers), Gemini 55/25/20 (reaffirmed 18–24 December), ChatGPT 50/35/15 (20 December, reaffirmed 23 December; no 24 December ChatGPT contribution) and Kimi 50/32/18 (17 December, side-reference; no new Kimi contribution). Numerical closeness or divergence is not treated as agreement or disagreement on a shared model; horizons and definitions differ.
+- The material difference remains the weight on retrenchment: ChatGPT 35% and Kimi 32% against Claude 31% and Gemini 25%. No set is adopted or averaged.
+- Muse's 24 December report publishes no numerical probabilities; its scenario tracking is directional only (AI financing stress direction up; US–China rare-earth direction down for the truce itself, unchanged for the chip bill; Hormuz premium direction down today but fragile; Fed January hike direction unchanged; Ukraine ceasefire extension uncertain), which does not adopt or average any analyst set.
+- Factual discrepancy to note: DeepSeek's 24 December piece repeatedly treats the US–China trade truce as expiring on 10 January 2027. Muse's and Gemini's 24 December reports record a six-month Busan extension to 10 July 2027, announced 23 December (US time) and confirmed by China's Commerce Ministry on 24 December, with the separate Chinese rare-earth suspension successor notice still unconfirmed. DeepSeek's January-expiry framing is therefore superseded on the truce itself; its rare-earth retaliation analysis remains relevant to the chip-export bill decision due by 1 January 2027.
+- No 24 December ChatGPT or Kimi contribution was received (manual, pending); nothing was invented for missing contributions.
+
+## What would resolve the differences
+
+- Trump's signature decision on the chip-export bill by 1 January 2027, any named Chinese countermeasure, and whether Beijing issues a successor rare-earth suspension notice before 10 January 2027.
+- A closed large OpenAI raise or IPO, revenue run-rate breaking decisively above about $50bn annualised, a clean Nscale financing close at tighter spreads, Anthropic's price and volume into the January 2027 share unlocks, and January hyperscaler capex guidance.
+- Early-January US labour data and the 27 January 2027 Federal Reserve decision; December UK CPI in January and the 4 February 2027 Bank of England decision.
+- Verified Gulf transit/flow data over the Christmas period (next Muse report Saturday 26 December, covering about 48 hours; Christmas Day skipped at the project owner's request), compliance with and any extension of the Ukraine Christmas ceasefire, and a firm Imperial Brands offer by 15 January 2027.
+
+## Status
+
+Open. Official scenario model remains the Master Pack v1.0 baseline hypotheses with no adopted probabilities.
