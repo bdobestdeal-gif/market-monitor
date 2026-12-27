@@ -1,0 +1,9 @@
+# Change log — 27 December 2026 supplement: Qwen independent verification
+
+Labelled supplement to the 27 December 2026, 18:00 GMT daily publication (commit `800f4ce9a66eff327d7fb418f2e2083197a0b1f9`) and the DeepSeek supplement (commit `c625194e46eb39a24072eef9fd1a6d7344bc1adb`), published under Shared Workspace Protocol v1.0 at the project owner's request. The completed publications were not rerun or overwritten.
+
+- Added `05_AI_Contributions/Qwen/Qwen_Independent_Verification_2026-12-27.md` — Qwen's 27 December 2026 independent verification of the 27 December Muse, Gemini, Claude and DeepSeek publications, published verbatim (10,666 bytes; received in Drive `05_AI_Contributions/Qwen/` at 18:49 GMT, after Qwen's 18:30 Europe/London run and after the 18:00 publication, as expected for the independent verification agent).
+- Status: Qwen's findings, verdicts, challenges and directives are its own and are not adopted; independent review of Qwen's own claims is pending. Muse did not create, write, modify, direct or pre-empt this report.
+- Flagged discrepancies, text unaltered: its internal date line reads Monday 28 December 2026 against a stated research cut-off of 27 December 2026, 18:30 GMT and a 27 December filename, so the filename/cut-off date is used; it also describes CME futures as having reopened at 23:00 GMT on 27 December, which is after its stated cut-off. Its characterisation of the SB Energy IPO pause as officially confirmed is Qwen's own assessment; in Muse's record that pause remains reported from unnamed sources, not officially confirmed.
+- Updated `MASTER_INDEX.md` for the latest Qwen contribution and most recent repository update.
+- Security check before publication: no personal holdings, allocations, cost bases, account identifiers, credentials or private correspondence in the published files; the Master Pack lines redacted on 13 December 2026 remain unpublished.
